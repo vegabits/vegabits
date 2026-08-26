@@ -18,7 +18,6 @@
 
 ### ~ > whoami
 
-<img src="assets/go-dance.gif" align="right" width="250">
 
 My name is Julian Vega and welcome to my profile page! I'm a infrastructure engineer with a
 passion for eating cinnamon rolls and drinking coffee. 
@@ -34,9 +33,9 @@ projects off github and onto my own private git instance until I can find a new 
 - terraform/opentofu IaC
 - building immutable infra with packer
 
-### Hobbies
+<img src="assets/go-dance.gif" align="right" width="250">
 
-<img src="assets/cka.png" align="right" width="250">
+### Hobbies
 
 - Baking cinnamon rolls
 - Trying out new coffee shops
